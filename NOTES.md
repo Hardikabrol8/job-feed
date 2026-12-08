@@ -7,3 +7,4 @@
 - Could not do: deploy from my sandbox; config is included (Procfile, render.yaml), not live yet.
 - Known limit: 72 duplicate groups exist and 28 disagree on experience (e.g. "Fresher" vs "5+ years"); I keep the first listing, so a fresher post can be hidden.
 - Known limit: dedupe keys on company+title+city only; same title with a different URL is treated as the same post.
+- Also: `pytest -q` failed with "No module named jobfeed" because pytest did not put the repo root on the path. Fixed with an empty `conftest.py`.
